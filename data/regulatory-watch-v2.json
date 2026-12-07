@@ -43,5 +43,14 @@
     "discovered_at": "2026-11-23T16:13:23.329437+00:00",
     "status": "needs_human_review",
     "note": "Discovery candidate only. Verify the primary document, legal force, provisions, jurisdiction and dates."
+  },
+  {
+    "id": "WATCH-13808fac018a5abc",
+    "source_id": "SRC-BIS-FSI",
+    "title": "AI firms’ FX borrowing",
+    "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+    "discovered_at": "2026-12-07T17:17:57.031498+00:00",
+    "status": "needs_human_review",
+    "note": "Discovery candidate only. Verify the primary document, legal force, provisions, jurisdiction and dates."
   }
 ]
