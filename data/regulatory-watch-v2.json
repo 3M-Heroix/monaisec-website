@@ -52,5 +52,14 @@
     "discovered_at": "2026-12-07T17:17:57.031498+00:00",
     "status": "needs_human_review",
     "note": "Discovery candidate only. Verify the primary document, legal force, provisions, jurisdiction and dates."
+  },
+  {
+    "id": "WATCH-bb51d480b0301e3f",
+    "source_id": "SRC-BIS-FSI",
+    "title": "AI misalignment and the limits of market discipline",
+    "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
+    "discovered_at": "2026-12-14T22:58:49.305988+00:00",
+    "status": "needs_human_review",
+    "note": "Discovery candidate only. Verify the primary document, legal force, provisions, jurisdiction and dates."
   }
 ]
