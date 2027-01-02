@@ -1,9 +1,1183 @@
 {
   "dataset_title": "MONAISEC Regulatory Watch Queue",
   "dataset_version": "1.0.0",
-  "last_checked_at": "2027-01-01T13:41:50.789191+00:00",
-  "window_start": "2026-12-31T13:09:07.524761+00:00",
+  "last_checked_at": "2027-01-02T12:17:01.542657+00:00",
+  "window_start": "2027-01-01T13:41:50.789191+00:00",
   "items": [
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Financial Policy Committee Record – September 2026",
+      "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/september-2026",
+      "summary": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
+      "published": "Wed, 30 Sep 2026 10:30:00 +0100",
+      "matched_terms": [
+        "financial stability"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537428+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "CMORG holds sector-wide cloud outage simulation exercise",
+      "url": "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
+      "summary": "The Cross-Market Operational Resilience Group (CMORG) yesterday (8 October 2026) completed its biennial simulation exercise, known as SIMEX26, focused this year on a global cloud services disruption.",
+      "published": "Fri, 09 Oct 2026 10:00:00 +0100",
+      "matched_terms": [
+        "operational resilience"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537312+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Bank of England sets out approach to tokenised collateral in central clearing",
+      "url": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
+      "summary": "The Bank of England has today launched a consultation supporting central counterparties (CCPs) acceptance of tokenised forms of eligible collateral.",
+      "published": "Thu, 29 Oct 2026 10:00:00 Z",
+      "matched_terms": [
+        "consultation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537223+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
+      "summary": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members.",
+      "published": "Tue, 03 Nov 2026 10:00:00 Z",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537196+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
+      "summary": "UK’s financial regulators are proposing a new guidance to help financial services firms prepare for and recover from cyber incidents as threats grow.",
+      "published": "Thu, 19 Nov 2026 08:00:00 Z",
+      "matched_terms": [
+        "cyber",
+        "consultation",
+        "guidance"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537128+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "summary": "The Prudential Regulation Authority (PRA) has today published the results of its 2026 Dynamic General Insurance Stress Test (DyGIST)",
+      "published": "Mon, 23 Nov 2026 10:00:00 Z",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537114+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Regulators implement growth-friendly securitisation reforms",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+      "summary": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
+      "published": "Wed, 25 Nov 2026 10:00:00 Z",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537089+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Financial Policy Committee Record – November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+      "summary": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
+      "published": "Thu, 26 Nov 2026 10:30:00 Z",
+      "matched_terms": [
+        "financial stability"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537073+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
+      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
+      "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "published": "Thu, 26 Nov 2026 12:49:47 Z",
+      "matched_terms": [
+        "guidance"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537057+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Payments systems Memorandum of Understanding",
+      "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
+      "summary": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
+      "published": "Thu, 26 Nov 2026 15:00:00 Z",
+      "matched_terms": [
+        "payment"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537044+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+      "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "published": "Tue, 01 Dec 2026 13:17:16 Z",
+      "matched_terms": [
+        "guidance"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537021+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+      "summary": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
+      "published": "Fri, 04 Dec 2026 12:00:00 Z",
+      "matched_terms": [
+        "consultation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.537007+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "First meeting of the Systemic Resilience Council",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+      "summary": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
+      "published": "Wed, 09 Dec 2026 15:00:00 Z",
+      "matched_terms": [
+        "operational resilience",
+        "cyber"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.536952+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
+      "published": "Fri, 11 Dec 2026 10:00:00 Z",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.536938+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful completion of a pilot.",
+      "published": "Fri, 18 Dec 2026 10:00:00 Z",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.536858+00:00"
+    },
+    {
+      "source_id": "SRC-BOE",
+      "publisher": "Bank of England",
+      "title": "Minutes of the Standards Advisory Panel - November 2026",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+      "published": "Tue, 29 Dec 2026 09:52:26 Z",
+      "matched_terms": [
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.536782+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "ESMA strengthens risk-based supervision to support simplification across the EU",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu",
+      "summary": " ESMA strengthens risk-based supervision to support simplification across the EU  \n  \n  16 December 2026 \n \n\n       \n               Simplification and Burden Reduction \n               Supervision \n           \n  \n               The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, continues to implement risk-based supervision to make supervision across the EU more focused, efficient and proportionate.  \n \n      \n               Under    ESMA’s Simplification and Burden Reduction agenda   , this work helps supervisory authorities focus their attention and resources on the risks that pose the greatest threat to investors, orderly markets and financial stability.  \n  This approach enables supervisors to become more agile and adaptable, shifting their focus to changing risks amid current uncertainties and rapid technological developments, while preserving the effectiveness and quality of supervision.  \n   Turning principles into practice   \n  Building on the&nbsp;   common principles developed for risk-based supervision   , ESMA is now working to embed these principles in the day-to-day supervisory practices of ESMA and National Compet",
+      "published": "",
+      "matched_terms": [
+        "financial stability",
+        "supervisory"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.346036+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+      "summary": " EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process \n  \n  16 December 2026 \n \n\n       \n               Digital Finance and Innovation \n               Joint Committee \n           \n  \n              The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA). \n \n      \n               A total of 19 CTPPs are identified as critical to the activities of financial entities in the European Union. These critical providers are:  \n \n Accenture plc \n  Amazon Web Services EMEA Sarl  \n  Bloomberg L.P.  \n  Capgemini SE  \n  Colt Technology Services  \n  Deutsche Telekom AG  \n  Digital Realty Trust L.P.  \n  Equinix (EMEA) B.V.  \n  Fidelity National Information Services, Inc.&nbsp;  \n  Google Cloud EMEA Limited  \n  International Business Machines Corporation (IBM)  \n  Kyndryl Inc.&nbsp;  \n  LSEG Data and Risk Limited&nbsp;  \n  Microsoft Ireland Operations Limited&nbsp;  \n  NTT DATA Inc.&nbsp;  \n  Oracle EMEA Holdings Limited&nbsp;  \n  Orange SA  \n  SAP SE&nbsp;  \n  Tata Consultancy Services Limited  \n",
+      "published": "",
+      "matched_terms": [
+        "operational resilience",
+        "third-party",
+        "cyber",
+        "digital operational resilience",
+        "dora",
+        "supervisory",
+        "risk management"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345888+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres",
+      "summary": " ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority \n  \n  16 December 2026 \n \n\n       \n               CCP \n               International cooperation \n           \n  \n               The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has signed a&nbsp;   Memorandum of Understanding (MoU)   &nbsp;with the International Financial Services Centres Authority (IFSCA). The MoU aims to facilitate cooperation and exchange of information on the recognition of central counterparties (CCPs) established in India and supervised by IFSCA.  \n \n      \n               ESMA has previously signed MoUs with the    Reserve Bank of India (RBI)    in January 2026 and with the    Securities and Exchange Board of India (SEBI)    in September 2026. The IFSCA &nbsp;agreement marks the final step towards restoring access for EU clearing members to Indian CCPs. It follows more than two years of sustained engagement between ESMA and Indian authorities.&nbsp;  \n  This MoU&nbsp;is the result of close and constructive cooperation between ESMA and IFSCA and&nbsp;reflects ESMA’s strong commitment to international super",
+      "published": "",
+      "matched_terms": [
+        "supervisory",
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345759+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "New Q&As available",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+      "summary": " New Q&amp;As available \n  \n  18 December 2026 \n \n\n       \n               MiFID - Secondary Markets \n               Trade Repositories \n           \n  \n               The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or updated the following questions and answer:  \n \n      \n              \n  European Market Infrastructure Regulation (EMIR)&nbsp;  \n \n  FIRDS fields 8 to 11  (1700)&nbsp; \n  EMIR Trade Repositories access to authorities under points (r) and (t) of Article 81(3)  (3004) \n   EMIR reporting to TRs: how to report fields 2.14 and 2.18 of Table 2 of COMMISSION DELEGATED REGULATION (EU) 2022/1855 when ISIN is not available    (3120)  \n \n \n Deleted Q&amp;As \n Markets in Financial Instruments Regulation (MiFIR) - Secondary Markets \n \n  Transparency - fees  (1553) \n   Transparency - data (pre- and/or post-trade data) available free of charge 15 minutes after publication    (1554)  \n \n \n  Questions and Answers section  \n \n &nbsp; \n ",
+      "published": "",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345626+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "ESMA consults on strengthening CSD default management",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+      "summary": " ESMA consults on strengthening CSD default management \n  \n  18 December 2026 \n \n\n       \n               Post Trading \n           \n  \n              The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has launched a  consultation  on proposed revisions to its guidelines on central securities depository (CSD) participant default rules and procedures under the Central Securities Depositories Regulation (CSDR). \n \n      \n               Default management procedures are an important safeguard for the resilience of EU securities markets. They help CSDs respond to a participant default in a predictable way, limiting potential disruptions to securities settlement.  \n  In the review, ESMA proposes to clarify the circumstances that may constitute a participant default, improve notification and communication arrangements, and strengthen the testing of default procedures, with an aim to ensure that CSDs have clear, effective and proportionate arrangements to manage participant defaults. The document also considers the application of the guidelines to Distributed Ledger Technology (DLT) settlement infrastructures.  \n  As part of ESMA’s effo",
+      "published": "",
+      "matched_terms": [
+        "trading",
+        "consultation",
+        "guideline",
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345560+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans",
+      "summary": " ESMA consults on simpler rules for CCP resolution colleges and resolution plans \n  \n  21 December 2026 \n \n\n       \n               CCP \n               Simplification and Burden Reduction \n           \n  \n               The European Securities and Markets Authority (ESMA) today launched a public    consultation    on proposed changes to the regulatory technical standards (RTS) for central counterparty (CCP) resolution colleges and the content of CCP resolution plans.  \n \n      \n               The proposed amendments aim to reduce unnecessary administrative burdens, streamline procedures and make resolution planning more efficient and practical, while maintaining safeguards and crisis preparedness.  \n  Building on the practical experience gained by resolution authorities in recent years, ESMA proposes to simplify how resolution colleges make decisions and share information. The amendments would also streamline the information required in resolution plans and give authorities more flexibility to tailor resolution scenarios to the characteristics and risks of each CCP.  \n  ESMA invites all interested stakeholders to respond to this consultation paper. In particular, responses are sought",
+      "published": "",
+      "matched_terms": [
+        "consultation",
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345435+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "MMF stress test parameters now available",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available",
+      "summary": " MMF stress test parameters now available  \n  \n  21 December 2026 \n \n\n       \n               Fund Management \n               Guidelines and Technical standards \n           \n  \n              The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its  2026 update of the Guidelines on stress test scenarios for money market funds (MMFs)  and launched a dedicated webpage where the  annual stress test parameters  are made available. \n \n      \n              From 2026, the latest parameters will be available on ESMA's website, giving MMF managers one point of access. The page includes common reference parameters for liquidity, credit risk, interest rates and exchange rates, and ESMA  will continue to work  &nbsp; with the ESRB and ECB on subsequent annual calibrations. \n The new approach allows the parameters to be updated annually without requiring annual revisions to the Guidelines. This follows a public consultation in which respondents supported publishing the annual calibration online instead. \n The 2026 adverse scenario has been calibrated to reflect increased tail risks amid prolonged geopolitical tensions and persist",
+      "published": "",
+      "matched_terms": [
+        "consultation",
+        "guideline",
+        "regulation",
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345299+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "ESMA publishes updated guidance on MiFIR transparency requirements",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements",
+      "summary": " ESMA publishes updated guidance on MiFIR transparency requirements \n  \n  21 December 2026 \n \n\n       \n               Trading \n           \n  \n              The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published an updated version of its  Manual on pre-trade and post-trade transparency , providing additional guidance on the revised Markets in Financial Instruments Regulation (MiFIR) transparency framework for derivatives and the requirements applicable to consolidated tape providers (CTPs). \n \n      \n               The update covers several areas, including derivatives transparency, the equity consolidated tape, the aggregation of post-trade reports, and CTP input and output data.  \n  This guidance will facilitate the implementation of the revised MiFIR framework and promote consistent reporting and transparency on data across the EU. This document makes available most of the existing requirements and clarifications in one single place, &nbsp;contributing to ESMA's Simplification and Burden Reduction (SBR) priority.  \n  The Manual will continue to be updated on a regular basis to reflect regulatory developments and pr",
+      "published": "",
+      "matched_terms": [
+        "trading",
+        "guidance",
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345157+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+      "summary": " Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation \n  \n  22 December 2026 \n \n\n       \n               Board of Appeal \n           \n  \n              The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has  dismissed an appeal  brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal. \n \n      \n               The appeal concerned the ESAs’ decision of 11 November 2025 to designate InterXion as a critical ICT third-party service provider for financial entities in the EU, under the Digital Operational Resilience Act (DORA).  \n  InterXion challenged its designation on several grounds, including the classification of its data centre and colocation services as ICT services under DORA, the information used to assess its criticality, and the ESAs’ calculation methodology.  \n  The Board of Appeal rejected all the grounds unanimously and upheld the ESAs’ decision in its entirety. It confirmed that Appellant’s ser",
+      "published": "",
+      "matched_terms": [
+        "operational resilience",
+        "third-party",
+        "digital operational resilience",
+        "dora",
+        "supervisory",
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.345047+00:00"
+    },
+    {
+      "source_id": "SRC-ESMA",
+      "publisher": "European Securities and Markets Authority",
+      "title": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close",
+      "summary": " ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close \n  \n  23 December 2026 \n \n\n       \n               ESMA newsletter \n           \n  \n              The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its   Spotlight on Markets newsletter  , covering key activities and publications from November and December 2026. \n \n      \n              This edition opens with a seasonal message from ESMA and highlights the  appointment of Jimmy Kvarnström as ESMA’s Vice-Chair . Mr Kvarnström, Executive Director of Markets at the Swedish Financial Supervisory Authority, began his two-and-a-half-year term on 16 December 2026. \n Top news highlights include the  authorisation of fairCT as the Consolidated Tape Provider for bonds , marking an important step towards more efficient and integrated EU capital markets;  ESMA’s work to strengthen risk-based supervision , supporting simplification and more proportionate supervision across the EU; and the  designation of 19 critical ICT third-party service providers  under the 2026 Digital Operational Resilience Act (DORA) designation process. \n O",
+      "published": "",
+      "matched_terms": [
+        "artificial intelligence",
+        "operational resilience",
+        "third-party",
+        "digital operational resilience",
+        "dora",
+        "supervisory",
+        "consultation",
+        "guidance"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.344885+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Litigation funding: access to justice does not justify breaking the law",
+      "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+      "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial means for claims management and law firms to bring claims on behalf of others. The UK is a major global litigation centre with a highly respected legal profession and courts system. Legal services are an important source of UK competitiveness.But some litigation funding arrangements for high-volume consumer claims have concerned us, as funding structures may incentivise poor conduct by claims firms. The level of control and influence a funder may exercise over a claims firm may be excessive or inappropriate.Funding can also rely on opaque, complex models – exposing consumers, investors and markets to financial crime and other risks.The risks we’re concerned aboutFinancial crime and conduct riskWe’ve seen multiple, complicated litigation funding chains, some of which span a large number of offshore jurisdictions, with complex corporate structures where the ultimate source of funds is unclear.In some instances",
+      "published": "Thursday, December 3, 2026 - 10:00",
+      "matched_terms": [
+        "operational resilience",
+        "third-party",
+        "cyber",
+        "data protection",
+        "supervisory",
+        "regulation",
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028772+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+      "summary": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank).\n\nTokenisation can make capital markets more efficient and effective and in doing so could help drive UK economic growth. One estimate suggests it could add up to £33 billion a year to UK GDP by 2035, with two-thirds of that gain outside the financial sector. The roadmap builds on the FCA and the Bank’s shared vision for tokenisation, published in May, supporting the Government’s Wholesale Financial Markets Digital Strategy and its ambition for the UK to lead in digital wholesale markets. The roadmap provides greater clarity on regulation and market infrastructure to help industry turn that ambition into reality. It outlines how the authorities will support tokenisation across the trade lifecycle including:Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028.Use: giving firms greater clarity on safeguarding, operational resilience, collateral and the prudential treatment of tokenised assets, helping firms use tokenised assets in similar ways to traditional assets where possible. Payments and se",
+      "published": "Monday, December 7, 2026 - 08:34",
+      "matched_terms": [
+        "operational resilience",
+        "payment",
+        "trading",
+        "consultation",
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028565+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Home and travel insurance: update on our commitments",
+      "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
+      "summary": "The FCA has seen encouraging improvements in home and travel insurance claims handling following Which?’s super-complaint, and will continue monitoring firms and taking action to ensure better consumer outcomes.\n\nWe have made substantial progress against the commitments we made in response to Which?'s super-complaint on home and travel insurance in December 2025, and firms have changed how they work as a result.We have challenged firms to strengthen claims handling and oversight, resulting in 15 firms taking action to improve systems and controls. This includes senior managers taking personal accountability for making improvements in 12 firms, and skilled persons reviews and enforcement investigations in 3.Firms have made improvements ranging from how they identify and monitor vulnerable consumers; improving how they communicate to customers about issues like storm cover and maintenance requirements during the sales and claims processes; and strengthening senior management oversight of and accountability for claims handling. We have tested the evidence of improvements and provided further challenge where we needed to.Recent research provides encouraging evidence of improvements in ",
+      "published": "Wednesday, December 9, 2026 - 10:01",
+      "matched_terms": [
+        "supervisory"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028457+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Making fca.org.uk simpler, clearer and easier to use",
+      "url": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+      "summary": "People come to fca.org.uk with a job to do, whether that’s applying for authorisation, accessing My FCA, or understanding our latest rules and guidance. So the information on fca.org.uk needs to be clear, easy to navigate, and straightforward to act on.That’s why we are constantly making changes to our site to make our information and services easier to find and understand.We're keen to better understand firms' regulatory experience, including what's working well, and where we could make improvements. It’s part of our work to become a smarter regulator and make it easier for firms to get things right.A clearer fca.org.ukIn December, we’re introducing a new look and feel for the website.We’re introducing clearer search and navigation, designed to make it easier to find important information and services, such as the Financial Services Register.We've also been improving how we organise and label our content. We are:Marking older guidance as 'historical', helping users distinguish it from information they should rely on today.Adding topic tags, making it easier to find related information and explore content on a particular subject.Introducing conversational search for our authorisati",
+      "published": "Thursday, December 10, 2026 - 10:00",
+      "matched_terms": [
+        "guidance"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028368+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA confirms changes to listing rules for closed-ended investment funds",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
+      "summary": "The FCA has today confirmed changes to its listing rules for closed-ended investment funds.\n\nThe changes strengthen safeguards where conflicts of interest arise, while preserving shareholder rights.The FCA is:Strengthening board independence protections when a fund is appointing a new investment manager.Supporting boards acting independently of any investment manager.Extending relevant related-party protections to proposed investment managers and their associates, ensuring consistent protections for all changes to investment manager fees and strategies.Recognising certain relationships between directors and substantial shareholders that proposed them for appointment.Shareholder rights are established in law. These targeted changes build on those principles and help to ensure the FCA's listing rules support effective governance, investor protection and market confidence in closed-end investment funds. In particular, the FCA wants to support the appropriate management of conflicts of interest and positive outcomes for investors as markets evolve. FCA rules for the closed-ended investment fund sector sit alongside powers that individual companies have to change their articles of assoc",
+      "published": "Friday, December 11, 2026 - 10:18",
+      "matched_terms": [
+        "consultation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028314+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+      "url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+      "summary": "The FCA has refused applications by Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited (Grosvenor firms) to register as Annex 1 financial institutions under The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (MLRs).\n\nThis means each firm must immediately stop lending activity.Grosvenor Funding Ltd was incorporated in 2017 and Grosvenor Funding (North West) Limited was incorporated in 2019. They provided short-term bridging finance secured over property.The FCA’s decision to refuse the Grosvenor firms’ applications was made on 7 December 2026. Regulated firms dealing with the Grosvenor firms should consider whether they can still do so following the refusal of the Grosvenor firms’ applications.Customers of these firms should contact us at annex1.queries@fca.org.uk if they have any concerns or questions.We raised concerns in 2024 about compliance with anti-money laundering standards directly with Annex 1 businesses in a letter to CEOs (PDF).We have also warned firms applying for Annex 1 registration that we are concerned about a number of risks among unregulated lenders, and that we are closely scrutinising their ",
+      "published": "Friday, December 11, 2026 - 13:02",
+      "matched_terms": [
+        "regulation",
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028227+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA makes investment costs clearer and simpler",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+      "summary": "People will get clear information about the cost of investing to help them better compare options and invest more confidently. This is part of a simplification of the rules by the FCA.\n\nFirms will have more freedom over how they present information, so they can communicate in ways that work for their customers. This means people will have a better idea of the costs they pay upfront and over time, as well as any charges and interest rates that apply to cash they hold.Lucy Castledine, director of consumer investments at the FCA, said:'Investing shouldn’t be harder to understand than it needs to be. People should be able to see what they’re paying, compare their options, make informed decisions about their money and, ultimately, better navigate their financial lives. 'We’ve listened to feedback and cut complexity, while keeping the information and protections that matter for people – all while giving industry more flexibility too.'Firms remain responsible under the Consumer Duty for helping customers understand what they are getting and whether it’s good value for them.The FCA has also listened to feedback on the proposals it consulted on in July and simplified its approach in a few a",
+      "published": "Monday, December 14, 2026 - 09:34",
+      "matched_terms": [
+        "consumer duty"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028156+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Medway Credit Union Limited enters administration",
+      "url": "https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration",
+      "summary": "Medway Credit Union Limited was placed into administration on 15 December 2026 and has now stopped trading. James Sleight and Stratford Hamilton of PKF Littlejohn Advisory LLP have been appointed as joint administrators.\n\nMedway Credit Union is a financial co-operative owned by its members. It is regulated by the Prudential Regulation Authority (PRA) and the FCA under Firm Reference Number (FRN) 213130.The Financial Services Compensation Scheme (FSCS) is stepping in to protect members and will return members’ money by 24 December 2026.Members who want more information from the FSCS about receiving their money can: email enquiries@fscs.org.ukcall 0800 678 1100 or 020 7741 4100, lines are open Monday to Friday from 9.00am to 5.00pm. view the FAQs on their websiteMembers who make or receive regular payments from their account (e.g., salary, rent or benefits) or want to discuss their accounts can contact the administrators by:emailing mcul@pkf-l.comcalling 01634 212980 or 01634 403335, or alternatively 0113 541 7890Guidance is also available on their website.",
+      "published": "Tuesday, December 15, 2026 - 14:33",
+      "matched_terms": [
+        "payment",
+        "trading",
+        "guidance",
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028060+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA confirms changes to help widen access to home ownership",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+      "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.\n\nThe regulator is making 6 changes to widen access to mortgages. It will:Make it easier for interest-only borrowers to show how they plan to repay the mortgage.Give lenders more flexibility on how they assess joint applications for retirement interest-only mortgages.Remind lenders of flexibility over repayment schedules, which could help people, such as first-time buyers and the self-employed, that have variable incomes or who aren’t paid monthly.Make it easier for firms to lend to people with a mortgage or income in foreign currency, such as people working in the Republic of Ireland.Clarify that previous credit issues shouldn't automatically prevent someone from being considered for a mortgage.Allow longer terms for regulated bridging loans. The changes take effect immediately. Lenders can choose whether to offer them and must still follow the FCA's affordable lending rules. The changes give lenders more room to compete and to serve people whose circumstances do not fit traditional lending models.The FCA h",
+      "published": "Thursday, December 17, 2026 - 09:06",
+      "matched_terms": [
+        "payment",
+        "consultation",
+        "guidance",
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.028023+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Making mortgages fit real lives, for all of life",
+      "url": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
+      "summary": "For many people, their home will become one of their biggest assets. As they approach retirement, they should be able to understand their options for using some of that wealth, where it's right for them.Around 4 million older homeowner households don't have enough for a moderate standard of living in retirement, according to our estimates. We predict this could rise to 4.85 million by 2040. Meanwhile, households of over-55s hold more than £3 trillion in housing wealth. For some, this wealth could help support a more secure and comfortable retirement.But making sense of the available options and deciding what's right for you isn’t always easy. Understanding of specialist later life mortgage products (lifetime and retirement interest-only mortgages) is low, and people may not consider them as part of a wider retirement plan.We want that to change.Making housing wealth work harder in later lifeInterim findings from our later life mortgages market study look at how stronger competition could improve support, widen choice and drive innovation to meet a broader range of consumer needs.A future market should help homeowners understand their options better, so they can consider housing wea",
+      "published": "Thursday, December 17, 2026 - 09:06",
+      "matched_terms": [
+        "payment",
+        "guidance",
+        "regulation",
+        "standard"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.027929+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA secures court order to shut down Beauforce Corporation Limited",
+      "url": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
+      "summary": "We applied to the Court to shut down Beauforce Corporation Limited (Beauforce) following evidence that it had continued providing debt management services despite restrictions put in place to protect consumers.\n\nBeauforce arranged debt management plans where customers made regular payments to the firm. It was then responsible for passing this money on to the companies they owed.",
+      "published": "Friday, December 18, 2026 - 16:19",
+      "matched_terms": [
+        "payment"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.027719+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "Persia International Bank Plc intention to enter administration",
+      "url": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+      "summary": "Persia International Bank plc (PIB) has notified the Bank of England and the Prudential Regulation Authority (PRA) of its intention to make an application to the court for an order to enter administration.PIB is a UK subsidiary. It is jointly owned by Bank Mellat and Bank Tejarat. It has been subject to UK sanctions since 29 September 2025. These include restrictions on its assets.Should the High Court place PIB into insolvency, we will work closely with the joint administrator, the PRA and the Bank of England, to support an orderly insolvency process and help ensure eligible depositors receive compensation as soon as possible.PIB remains an authorised firm and subject to the FCA and PRA rules.The Bank of England published further information in its statement.",
+      "published": "Tuesday, December 22, 2026 - 12:18",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.027698+00:00"
+    },
+    {
+      "source_id": "SRC-FCA-NEWS",
+      "publisher": "Financial Conduct Authority",
+      "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100 to invest, according to new research from the FCA.\n\nThe findings accompany a warning from the FCA that consumers should understand what they're giving AI agents permission to do before letting them act on their behalf, including what financial information or accounts they can access and whether they can take actions without asking again.Unlike AI tools that simply provide information, personal AI agents can also take actions on someone's behalf, such as paying bills or making purchases. Consumers see benefits, but want to retain controlConsumers see benefits from personal AI agents, including saving time on research (34%). Around 1 in 5 would be comfortable allowing an AI agent to recommend and carry out a financial action, such as switching a financial product (19%) or making a purchase (18%), after receiving their approval.However, around half would not be comfortable allowing an AI agent to move money between their accounts (50%) or pay a bill or friend (48%).AI agent use higher among younger consumers N",
+      "published": "Tuesday, December 29, 2026 - 10:00",
+      "matched_terms": [
+        "ai agent",
+        "guidance"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.027554+00:00"
+    },
+    {
+      "source_id": "SRC-FED-BANKREG",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "title": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260911a.htm",
+      "summary": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
+      "published": "Fri, 11 Sep 2026 14:00:00 GMT",
+      "matched_terms": [
+        "third-party",
+        "guidance",
+        "risk management"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.000364+00:00"
+    },
+    {
+      "source_id": "SRC-FED-BANKREG",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
+      "summary": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
+      "published": "Thu, 24 Sep 2026 18:30:00 GMT",
+      "matched_terms": [
+        "payment"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.000349+00:00"
+    },
+    {
+      "source_id": "SRC-FED-BANKREG",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
+      "summary": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+      "published": "Fri, 2 Oct 2026 20:00:00 GMT",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.000309+00:00"
+    },
+    {
+      "source_id": "SRC-FED-BANKREG",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "title": "Agencies extend comment period for proposed third-party risk management guidance",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "summary": "Agencies extend comment period for proposed third-party risk management guidance",
+      "published": "Fri, 13 Nov 2026 21:15:00 GMT",
+      "matched_terms": [
+        "third-party",
+        "guidance",
+        "risk management"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.000295+00:00"
+    },
+    {
+      "source_id": "SRC-FED-BANKREG",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.000244+00:00"
+    },
+    {
+      "source_id": "SRC-FED-BANKREG",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "published": "Tue, 29 Dec 2026 19:00:00 GMT",
+      "matched_terms": [
+        "regulation"
+      ],
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:07.000196+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:CONT_AD%282026%29784350",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3ACONT_AD%25282026%2529784350",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:CONT_AD%282026%29784350",
+      "published": "2027-01-01T15:02:51.235+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:1c58e5e5-553d-11f1-b3e2-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.970057+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:ITRE_AM%282026%29788849",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AITRE_AM%25282026%2529788849",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:ITRE_AM%282026%29788849",
+      "published": "2027-01-01T15:01:54.502+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:3889bc80-553e-11f1-b3e2-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.970042+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:EMPL_AM%282026%29788860",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AEMPL_AM%25282026%2529788860",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:EMPL_AM%282026%29788860",
+      "published": "2027-01-01T15:01:53.776+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:816a8fff-4ece-11f1-b3e2-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.970026+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:ENVI_AD%282026%29784252",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AENVI_AD%25282026%2529784252",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:ENVI_AD%282026%29784252",
+      "published": "2027-01-01T14:58:50.967+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:7d1a90e7-4a78-11f1-8095-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.969995+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:REGI_AD%282026%29782321",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AREGI_AD%25282026%2529782321",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:REGI_AD%282026%29782321",
+      "published": "2027-01-01T14:57:53.459+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:34b9c8bf-553e-11f1-b3e2-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.969950+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:FEMM_AD%282026%29785117",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AFEMM_AD%25282026%2529785117",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:FEMM_AD%282026%29785117",
+      "published": "2027-01-01T14:56:54.816+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:fff6e376-74a2-11f1-bf5e-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.969934+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:IMCO_AD%282026%29782506",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AIMCO_AD%25282026%2529782506",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:IMCO_AD%282026%29782506",
+      "published": "2027-01-01T14:55:50.346+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:36c74166-553d-11f1-b3e2-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.969904+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: ep:P10_A%282026%290308",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282026%25290308",
+      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282026%290308",
+      "published": "2027-01-01T14:54:20.669+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:57feed29-e405-11f1-b745-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.969888+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: consolidation:2024D3238%2F20261125, celex:02024D3238-20261125, eli:dec_impl:2024:3238:2026-11-25",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2024D3238%252F20261125%20celex%3A02024D3238-20261125%20eli%3Adec_impl%3A2024%3A3238%3A2026-11-25",
+      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2024D3238%2F20261125, celex:02024D3238-20261125, eli:dec_impl:2024:3238:2026-11-25",
+      "published": "2026-12-31T16:04:42.326+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:cd93215e-0382-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.961747+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: consolidation:2024D3238%2F20261125_0070010",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2024D3238%252F20261125_0070010",
+      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2024D3238%2F20261125_0070010",
+      "published": "2026-12-31T16:04:29.567+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:c8349e5d-0382-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.961729+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: consolidation:2022R0123%2F20281224, celex:02022R0123-20281224, eli:reg:2022:123:2028-12-24",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2022R0123%252F20281224%20celex%3A02022R0123-20281224%20eli%3Areg%3A2022%3A123%3A2028-12-24",
+      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2022R0123%2F20281224, celex:02022R0123-20281224, eli:reg:2022:123:2028-12-24",
+      "published": "2026-12-31T15:37:43.686+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:504d1c4c-037e-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.960849+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: consolidation:2022R0123%2F20281224_8010010",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2022R0123%252F20281224_8010010",
+      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2022R0123%2F20281224_8010010",
+      "published": "2026-12-31T15:37:30.069+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:4c4b913b-037e-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.960814+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: consolidation:2008L0068%2F20261227, celex:02008L0068-20261227, eli:dir:2008:68:2026-12-27",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2008L0068%252F20261227%20celex%3A02008L0068-20261227%20eli%3Adir%3A2008%3A68%3A2026-12-27",
+      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2008L0068%2F20261227, celex:02008L0068-20261227, eli:dir:2008:68:2026-12-27",
+      "published": "2026-12-31T15:20:45.054+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:2e465cf7-038a-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.960429+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: consolidation:2008L0068%2F20261227_0280010",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2008L0068%252F20261227_0280010",
+      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2008L0068%2F20261227_0280010",
+      "published": "2026-12-31T15:20:31.755+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:2b7848d5-038a-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.960345+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0359, ecli:ECLI%3AEU%3AC%3A2026%3A898",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0359%20ecli%3AECLI%253AEU%253AC%253A2026%253A898",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0359, ecli:ECLI%3AEU%3AC%3A2026%3A898",
+      "published": "2026-12-31T10:15:23.088+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:924d94bf-cdf7-11f1-8b4c-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958761+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0660, ecli:ECLI%3AEU%3AC%3A2026%3A885",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0660%20ecli%3AECLI%253AEU%253AC%253A2026%253A885",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0660, ecli:ECLI%3AEU%3AC%3A2026%3A885",
+      "published": "2026-12-31T10:05:39.849+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:4095f59e-cdff-11f1-8b4c-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958629+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0420, ecli:ECLI%3AEU%3AC%3A2026%3A893",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0420%20ecli%3AECLI%253AEU%253AC%253A2026%253A893",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0420, ecli:ECLI%3AEU%3AC%3A2026%3A893",
+      "published": "2026-12-31T10:03:21.755+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:4ad53983-cdf7-11f1-8b4c-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958517+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0239, ecli:ECLI%3AEU%3AC%3A2026%3A995",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0239%20ecli%3AECLI%253AEU%253AC%253A2026%253A995",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0239, ecli:ECLI%3AEU%3AC%3A2026%3A995",
+      "published": "2026-12-31T10:02:48.212+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:3f5ee294-e3fd-11f1-b745-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958485+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0237, ecli:ECLI%3AEU%3AC%3A2026%3A1098",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0237%20ecli%3AECLI%253AEU%253AC%253A2026%253A1098",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0237, ecli:ECLI%3AEU%3AC%3A2026%3A1098",
+      "published": "2026-12-31T09:53:09.540+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:2d51849d-f489-11f1-a9c0-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958355+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025TJ0182, ecli:ECLI%3AEU%3AT%3A2026%3A811",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025TJ0182%20ecli%3AECLI%253AEU%253AT%253A2026%253A811",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025TJ0182, ecli:ECLI%3AEU%3AT%3A2026%3A811",
+      "published": "2026-12-31T09:33:52.549+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:c8338898-ee2f-11f1-a9c0-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958223+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0203, ecli:ECLI%3AEU%3AC%3A2026%3A863",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0203%20ecli%3AECLI%253AEU%253AC%253A2026%253A863",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0203, ecli:ECLI%3AEU%3AC%3A2026%3A863",
+      "published": "2026-12-31T09:29:48.717+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:fa196404-c876-11f1-a77b-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958142+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0325, ecli:ECLI%3AEU%3AC%3A2026%3A1026",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0325%20ecli%3AECLI%253AEU%253AC%253A2026%253A1026",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0325, ecli:ECLI%3AEU%3AC%3A2026%3A1026",
+      "published": "2026-12-31T09:27:09.321+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:6c924e40-e97c-11f1-b745-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.958022+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0879, ecli:ECLI%3AEU%3AC%3A2026%3A857",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0879%20ecli%3AECLI%253AEU%253AC%253A2026%253A857",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0879, ecli:ECLI%3AEU%3AC%3A2026%3A857",
+      "published": "2026-12-31T09:26:39.528+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:12ab8579-c877-11f1-a77b-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957988+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0274, ecli:ECLI%3AEU%3AC%3A2026%3A989",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0274%20ecli%3AECLI%253AEU%253AC%253A2026%253A989",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0274, ecli:ECLI%3AEU%3AC%3A2026%3A989",
+      "published": "2026-12-31T09:14:05.579+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:3f29c8d3-e3fd-11f1-b745-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957893+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025TJ0180, ecli:ECLI%3AEU%3AT%3A2026%3A810",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025TJ0180%20ecli%3AECLI%253AEU%253AT%253A2026%253A810",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025TJ0180, ecli:ECLI%3AEU%3AT%3A2026%3A810",
+      "published": "2026-12-31T09:12:31.598+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:c83ab489-ee2f-11f1-a9c0-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957876+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0896, ecli:ECLI%3AEU%3AC%3A2026%3A1099",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0896%20ecli%3AECLI%253AEU%253AC%253A2026%253A1099",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0896, ecli:ECLI%3AEU%3AC%3A2026%3A1099",
+      "published": "2026-12-31T09:04:41.647+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:2ca9abdb-f489-11f1-a9c0-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957844+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0845, ecli:ECLI%3AEU%3AC%3A2026%3A801",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0845%20ecli%3AECLI%253AEU%253AC%253A2026%253A801",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0845, ecli:ECLI%3AEU%3AC%3A2026%3A801",
+      "published": "2026-12-31T08:25:37.569+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:8823f2c5-bd70-11f1-9aae-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957574+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0339, ecli:ECLI%3AEU%3AC%3A2026%3A929",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0339%20ecli%3AECLI%253AEU%253AC%253A2026%253A929",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0339, ecli:ECLI%3AEU%3AC%3A2026%3A929",
+      "published": "2026-12-31T08:25:11.915+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:e5d47f64-d8fd-11f1-8501-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957558+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0394, ecli:ECLI%3AEU%3AC%3A2026%3A1072",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0394%20ecli%3AECLI%253AEU%253AC%253A2026%253A1072",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0394, ecli:ECLI%3AEU%3AC%3A2026%3A1072",
+      "published": "2026-12-31T07:58:11.813+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:8a638e0e-eefe-11f1-a9c0-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957352+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0321, ecli:ECLI%3AEU%3AC%3A2026%3A859",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0321%20ecli%3AECLI%253AEU%253AC%253A2026%253A859",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0321, ecli:ECLI%3AEU%3AC%3A2026%3A859",
+      "published": "2026-12-31T07:02:38.233+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:fcd6d657-c876-11f1-a77b-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.957073+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62024CJ0571, ecli:ECLI%3AEU%3AC%3A2026%3A839",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0571%20ecli%3AECLI%253AEU%253AC%253A2026%253A839",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0571, ecli:ECLI%3AEU%3AC%3A2026%3A839",
+      "published": "2026-12-31T06:47:01.259+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:98a75e0f-c2f4-11f1-bfcb-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.956927+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata update: celex:62025CJ0357, ecli:ECLI%3AEU%3AC%3A2026%3A1131",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0357%20ecli%3AECLI%253AEU%253AC%253A2026%253A1131",
+      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0357, ecli:ECLI%3AEU%3AC%3A2026%3A1131",
+      "published": "2026-12-31T06:45:46.984+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:e56ec116-fa04-11f1-b38b-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:05.956893+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata create: oj:C_202606436, eli:C:2026:6436:oj",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606436%20eli%3AC%3A2026%3A6436%3Aoj",
+      "summary": "Cellar notification: CREATE. Identifiers: oj:C_202606436, eli:C:2026:6436:oj",
+      "published": "2026-12-31T02:37:25.649+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:7874916f-04ba-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:03.901461+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata create: oj:C_202606689, eli:C:2026:6689:oj",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606689%20eli%3AC%3A2026%3A6689%3Aoj",
+      "summary": "Cellar notification: CREATE. Identifiers: oj:C_202606689, eli:C:2026:6689:oj",
+      "published": "2026-12-31T02:37:24.386+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:78b45991-04ba-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:03.901443+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata create: oj:C_202606644, eli:C:2026:6644:oj",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606644%20eli%3AC%3A2026%3A6644%3Aoj",
+      "summary": "Cellar notification: CREATE. Identifiers: oj:C_202606644, eli:C:2026:6644:oj",
+      "published": "2026-12-31T02:37:24.245+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:78cee672-04ba-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:03.901426+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata create: oj:C_202606587, eli:C:2026:6587:oj",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606587%20eli%3AC%3A2026%3A6587%3Aoj",
+      "summary": "Cellar notification: CREATE. Identifiers: oj:C_202606587, eli:C:2026:6587:oj",
+      "published": "2026-12-31T02:37:24.162+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:7890cc00-04ba-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:03.901408+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata create: oj:L_202602813, eli:dec_impl:2026:2813:oj",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202602813%20eli%3Adec_impl%3A2026%3A2813%3Aoj",
+      "summary": "Cellar notification: CREATE. Identifiers: oj:L_202602813, eli:dec_impl:2026:2813:oj",
+      "published": "2026-12-31T02:36:29.713+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:71c3c4d9-04ba-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:03.901271+00:00"
+    },
+    {
+      "source_id": "SRC-EURLEX-CELLAR",
+      "publisher": "Publications Office of the European Union",
+      "title": "EU legal document metadata create: oj:L_202602814, eli:reg:2026:2814:oj",
+      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202602814%20eli%3Areg%3A2026%3A2814%3Aoj",
+      "summary": "Cellar notification: CREATE. Identifiers: oj:L_202602814, eli:reg:2026:2814:oj",
+      "published": "2026-12-31T02:36:28.541+01:00",
+      "matched_terms": [
+        "EU legal document update"
+      ],
+      "cellar_id": "cellar:71da5a1a-04ba-11f2-ac06-01aa75ed71a1",
+      "status": "needs_review",
+      "discovered_at": "2027-01-02T12:17:03.901224+00:00"
+    },
     {
       "source_id": "SRC-EURLEX-CELLAR",
       "publisher": "Publications Office of the European Union",
@@ -3041,1173 +4215,11 @@
       "cellar_id": "cellar:ee7d95ff-39ce-11f1-814f-01aa75ed71a1",
       "status": "needs_review",
       "discovered_at": "2027-01-01T13:41:54.364282+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:ENVI_AM%282026%29784247",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AENVI_AM%25282026%2529784247",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:ENVI_AM%282026%29784247",
-      "published": "2026-12-31T00:34:31.664+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:fb66b119-033f-11f1-825d-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364268+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_PV%282026%2904-29-ITM-005-17",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_PV%25282026%252904-29-ITM-005-17",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_PV%282026%2904-29-ITM-005-17",
-      "published": "2026-12-31T00:34:23.053+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:7209076c-47ab-11f1-8095-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364255+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:ENVI_AG%282026%29791999",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AENVI_AG%25282026%2529791999",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:ENVI_AG%282026%29791999",
-      "published": "2026-12-31T00:33:49.012+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:06c2cd3f-acf9-11f1-b9e5-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364235+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282026%290093-AM-117-117%20%2811-04%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282026%25290093-AM-117-117%2520%252811-04%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282026%290093-AM-117-117%20%2811-04%29",
-      "published": "2026-12-31T00:33:46.444+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:bfdff52e-db2e-11f1-8501-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364221+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_TA%282026%290140",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_TA%25282026%25290140",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_TA%282026%290140",
-      "published": "2026-12-31T00:33:40.786+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:52ff4a7f-47ae-11f1-8095-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364207+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_OJQ%282026%2911-12%20%28V-28%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_OJQ%25282026%252911-12%2520%2528V-28%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_OJQ%282026%2911-12%20%28V-28%29",
-      "published": "2026-12-31T00:33:32.340+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:b99c8eb5-d2b3-11f1-9458-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364193+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_PV%282026%2911-12-ITM-006-08",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_PV%25282026%252911-12-ITM-006-08",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_PV%282026%2911-12-ITM-006-08",
-      "published": "2026-12-31T00:33:22.894+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:89a1282b-e00e-11f1-b50a-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364179+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:L_202602773, eli:reg:2026:2773:oj, celex:32026R2773",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202602773%20eli%3Areg%3A2026%3A2773%3Aoj%20celex%3A32026R2773",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:L_202602773, eli:reg:2026:2773:oj, celex:32026R2773",
-      "published": "2026-12-31T00:32:33.608+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:b248fe94-0328-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364166+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_OJQ%282026%2904-29%20%28V-84%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_OJQ%25282026%252904-29%2520%2528V-84%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_OJQ%282026%2904-29%20%28V-84%29",
-      "published": "2026-12-31T00:32:23.701+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:8347c7a3-3fa1-11f1-8095-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364150+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-243-252%20%2801-13%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-243-252%2520%252801-13%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-243-252%20%2801-13%29",
-      "published": "2026-12-31T00:10:28.542+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:83d45a87-f33a-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364137+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:ENVI_AD%282025%29775606",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AENVI_AD%25282025%2529775606",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:ENVI_AD%282025%29775606",
-      "published": "2026-12-31T00:10:22.522+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:a4ce2a63-be6e-11f0-a612-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364123+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:SANT_PR%282025%29775742",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3ASANT_PR%25282025%2529775742",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:SANT_PR%282025%29775742",
-      "published": "2026-12-31T00:09:46.366+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:bd77c729-89a8-11f0-9af8-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364107+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-256-257%20%2801-14%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-256-257%2520%252801-14%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-256-257%20%2801-14%29",
-      "published": "2026-12-31T00:09:40.736+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6e6216b5-f33a-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364092+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-258-258%20%2801-13%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-258-258%2520%252801-13%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-258-258%20%2801-13%29",
-      "published": "2026-12-31T00:09:34.354+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:8e8b4608-f33a-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364079+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:SANT_AM%282025%29778031",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3ASANT_AM%25282025%2529778031",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:SANT_AM%282025%29778031",
-      "published": "2026-12-31T00:09:27.787+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:b34cdfc1-adde-11f0-89c6-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364065+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:SANT_AM%282025%29778032",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3ASANT_AM%25282025%2529778032",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:SANT_AM%282025%29778032",
-      "published": "2026-12-31T00:09:20.718+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:b8a966f2-adde-11f0-89c6-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364052+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_TA%282026%290395",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_TA%25282026%25290395",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_TA%282026%290395",
-      "published": "2026-12-31T00:08:49.956+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:0802bf64-ea7f-11f1-b745-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364039+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_TA%282026%290001",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_TA%25282026%25290001",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_TA%282026%290001",
-      "published": "2026-12-31T00:08:41.270+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:8491f431-f6fa-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364025+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_OJQ%282026%2911-25%20%28V-26%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_OJQ%25282026%252911-25%2520%2528V-26%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_OJQ%282026%2911-25%20%28V-26%29",
-      "published": "2026-12-31T00:08:34.864+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6e6968ca-d932-11f1-8501-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.364011+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_PV%282026%2901-19-ITM-014",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_PV%25282026%252901-19-ITM-014",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_PV%282026%2901-19-ITM-014",
-      "published": "2026-12-31T00:08:28.386+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:b80c91d2-f63b-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363997+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_OJQ%282026%2901-19%20%28D-47%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_OJQ%25282026%252901-19%2520%2528D-47%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_OJQ%282026%2901-19%20%28D-47%29",
-      "published": "2026-12-31T00:08:22.475+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:32d9aa24-dd3b-11f0-8da2-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363984+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-001-242%20%2801-19%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-001-242%2520%252801-19%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-001-242%20%2801-19%29",
-      "published": "2026-12-31T00:07:40.427+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:bf1d230f-f54d-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363970+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-262-262%20%2811-18%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-262-262%2520%252811-18%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-262-262%20%2811-18%29",
-      "published": "2026-12-31T00:07:34.815+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:e9f1fa93-e816-11f1-b745-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363956+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-261-261%20%2811-18%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-261-261%2520%252811-18%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-261-261%20%2811-18%29",
-      "published": "2026-12-31T00:07:28.641+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:dbd575e2-e816-11f1-b745-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363943+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_A%282025%290272-AM-253-255%20%2801-14%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_A%25282025%25290272-AM-253-255%2520%252801-14%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_A%282025%290272-AM-253-255%20%2801-14%29",
-      "published": "2026-12-31T00:07:23.000+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:61d9eda4-f33a-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363928+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:C_202603700, eli:C:2026:3700:oj, celex:52026AP0001",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202603700%20eli%3AC%3A2026%3A3700%3Aoj%20celex%3A52026AP0001",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:C_202603700, eli:C:2026:3700:oj, celex:52026AP0001",
-      "published": "2026-12-31T00:07:04.854+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:cfe06739-9066-11f1-9262-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363914+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:52025IR1935, oj:C_202600767, eli:C:2026:767:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A52025IR1935%20oj%3AC_202600767%20eli%3AC%3A2026%3A767%3Aoj%20cor%3ACOR-2025-01935%20immc%3ACOR-2025-01935",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:52025IR1935, oj:C_202600767, eli:C:2026:767:oj, cor:COR-2025-01935, immc:COR-2025-01935",
-      "published": "2026-12-31T00:06:48.888+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:1cecbba2-1123-11f1-8870-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363899+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_OJQ%282026%2901-20%20%28V-47%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_OJQ%25282026%252901-20%2520%2528V-47%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_OJQ%282026%2901-20%20%28V-47%29",
-      "published": "2026-12-31T00:06:31.839+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:073abab3-f339-11f0-b9bc-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363881+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:32026R2830, oj:L_202602830, eli:reg:2026:2830:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A32026R2830%20oj%3AL_202602830%20eli%3Areg%3A2026%3A2830%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:32026R2830, oj:L_202602830, eli:reg:2026:2830:oj",
-      "published": "2026-12-31T00:06:31.837+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:ea102b66-0328-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363867+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P10_PV%282026%2911-25-ITM-008-14",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP10_PV%25282026%252911-25-ITM-008-14",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P10_PV%282026%2911-25-ITM-008-14",
-      "published": "2026-12-31T00:06:23.449+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6896f3ce-e9e2-11f1-b745-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363852+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:AGRI_AM%282023%29757146",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AAGRI_AM%25282023%2529757146",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:AGRI_AM%282023%29757146",
-      "published": "2026-12-30T21:16:25.519+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:832caa24-53e3-11f1-b3e2-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363838+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P9_A%282024%290149",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP9_A%25282024%25290149",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P9_A%282024%290149",
-      "published": "2026-12-30T21:16:19.672+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:aef559ed-fe44-11ee-a251-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363825+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P9_OJQ%282024%2904-23%20%28D-36%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP9_OJQ%25282024%252904-23%2520%2528D-36%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P9_OJQ%282024%2904-23%20%28D-36%29",
-      "published": "2026-12-30T21:16:11.137+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6f0ea1b5-7eb7-11f0-9af8-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363811+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P9_OJQ%282024%2904-24%20%28V-36%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP9_OJQ%25282024%252904-24%2520%2528V-36%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P9_OJQ%282024%2904-24%20%28V-36%29",
-      "published": "2026-12-30T21:16:01.996+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:b00a2e14-7eb6-11f0-9af8-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363797+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: consil:ST_11502_2023_ADD_1, immc:ST%2011502%202023%20ADD%201",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consil%3AST_11502_2023_ADD_1%20immc%3AST%252011502%25202023%2520ADD%25201",
-      "summary": "Cellar notification: UPDATE. Identifiers: consil:ST_11502_2023_ADD_1, immc:ST%2011502%202023%20ADD%201",
-      "published": "2026-12-30T21:14:47.317+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:68240bf4-2a10-11ee-839d-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363783+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P9_PV%282024%2904-24-ITM-007-28",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP9_PV%25282024%252904-24-ITM-007-28",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P9_PV%282024%2904-24-ITM-007-28",
-      "published": "2026-12-30T21:14:37.584+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:a83ba760-7eb4-11f0-9af8-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363768+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:AGRI_AM%282023%29757147",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AAGRI_AM%25282023%2529757147",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:AGRI_AM%282023%29757147",
-      "published": "2026-12-30T21:14:31.143+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:999730a5-53e3-11f1-b3e2-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363754+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P9_TA%282024%290341",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP9_TA%25282024%25290341",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P9_TA%282024%290341",
-      "published": "2026-12-30T21:14:23.132+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:1b486c02-06d0-11ef-a251-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363741+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:32026L2727, oj:L_202602727, eli:dir:2026:2727:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A32026L2727%20oj%3AL_202602727%20eli%3Adir%3A2026%3A2727%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:32026L2727, oj:L_202602727, eli:dir:2026:2727:oj",
-      "published": "2026-12-30T21:13:31.002+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:519bfcd6-f8f1-11f1-b38b-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363726+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: consil:ST_17196_2026_INIT, immc:ST%2017196%202026%20INIT",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consil%3AST_17196_2026_INIT%20immc%3AST%252017196%25202026%2520INIT",
-      "summary": "Cellar notification: UPDATE. Identifiers: consil:ST_17196_2026_INIT, immc:ST%2017196%202026%20INIT",
-      "published": "2026-12-30T21:13:25.833+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:f46a614b-f923-11f1-b38b-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363711+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:52026AG0015%2801%29, oj:C_202606628, eli:C:2026:6628:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A52026AG0015%252801%2529%20oj%3AC_202606628%20eli%3AC%3A2026%3A6628%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:52026AG0015%2801%29, oj:C_202606628, eli:C:2026:6628:oj",
-      "published": "2026-12-30T21:12:31.192+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:8d8c3842-fa84-11f1-b38b-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363696+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:L_202602788, eli:dec:2026:2788:oj, celex:32026D2788",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202602788%20eli%3Adec%3A2026%3A2788%3Aoj%20celex%3A32026D2788",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:L_202602788, eli:dec:2026:2788:oj, celex:32026D2788",
-      "published": "2026-12-30T21:12:30.624+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:8f5d5061-f8f1-11f1-b38b-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363680+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:ENVI_AD%282024%29757169",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AENVI_AD%25282024%2529757169",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:ENVI_AD%282024%29757169",
-      "published": "2026-12-30T21:11:22.771+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:60c89171-7eb6-11f0-9af8-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363665+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:AGRI_PR%282023%29756010",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AAGRI_PR%25282023%2529756010",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:AGRI_PR%282023%29756010",
-      "published": "2026-12-30T21:10:46.775+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:7095a003-bbc9-11f0-b37f-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363651+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:P9_PV%282024%2904-23-ITM-018",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AP9_PV%25282024%252904-23-ITM-018",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:P9_PV%282024%2904-23-ITM-018",
-      "published": "2026-12-30T21:10:40.804+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:429771c7-5dde-11f1-aa6d-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363637+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ep:AGRI_AM%282023%29757119",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ep%3AAGRI_AM%25282023%2529757119",
-      "summary": "Cellar notification: UPDATE. Identifiers: ep:AGRI_AM%282023%29757119",
-      "published": "2026-12-30T21:10:34.367+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6f675303-53e3-11f1-b3e2-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363623+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:52026AG0015%2802%29, oj:C_202606629, eli:C:2026:6629:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A52026AG0015%252802%2529%20oj%3AC_202606629%20eli%3AC%3A2026%3A6629%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:52026AG0015%2802%29, oj:C_202606629, eli:C:2026:6629:oj",
-      "published": "2026-12-30T21:10:31.366+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:3a7f467a-fa85-11f1-b38b-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363609+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: consil:ST_11502_2023_INIT, immc:ST%2011502%202023%20INIT",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consil%3AST_11502_2023_INIT%20immc%3AST%252011502%25202023%2520INIT",
-      "summary": "Cellar notification: UPDATE. Identifiers: consil:ST_11502_2023_INIT, immc:ST%2011502%202023%20INIT",
-      "published": "2026-12-30T21:10:26.860+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:01789d2a-2a17-11ee-839d-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363593+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62023TJ0428, ecli:ECLI%3AEU%3AT%3A2026%3A715",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62023TJ0428%20ecli%3AECLI%253AEU%253AT%253A2026%253A715",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62023TJ0428, ecli:ECLI%3AEU%3AT%3A2026%3A715",
-      "published": "2026-12-30T15:02:01.859+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:3a9e78c2-d83b-11f1-8501-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363474+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CJ0237, ecli:ECLI%3AEU%3AC%3A2026%3A927",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0237%20ecli%3AECLI%253AEU%253AC%253A2026%253A927",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0237, ecli:ECLI%3AEU%3AC%3A2026%3A927",
-      "published": "2026-12-30T14:45:19.799+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:c212bff7-d8fd-11f1-8501-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363371+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CC0535, ecli:ECLI%3AEU%3AC%3A2026%3A574",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CC0535%20ecli%3AECLI%253AEU%253AC%253A2026%253A574",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CC0535, ecli:ECLI%3AEU%3AC%3A2026%3A574",
-      "published": "2026-12-30T13:03:13.116+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:53d76ad9-7b81-11f1-bf5e-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363203+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CC0325, ecli:ECLI%3AEU%3AC%3A2026%3A421",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CC0325%20ecli%3AECLI%253AEU%253AC%253A2026%253A421",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CC0325, ecli:ECLI%3AEU%3AC%3A2026%3A421",
-      "published": "2026-12-30T13:02:15.140+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:ceb1d630-5503-11f1-b3e2-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363174+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62024CC0482, ecli:ECLI%3AEU%3AC%3A2026%3A194",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CC0482%20ecli%3AECLI%253AEU%253AC%253A2026%253A194",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CC0482, ecli:ECLI%3AEU%3AC%3A2026%3A194",
-      "published": "2026-12-30T12:26:56.258+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:ff294e56-1e06-11f1-8c3a-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363101+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CC0312, ecli:ECLI%3AEU%3AC%3A2026%3A487",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CC0312%20ecli%3AECLI%253AEU%253AC%253A2026%253A487",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CC0312, ecli:ECLI%3AEU%3AC%3A2026%3A487",
-      "published": "2026-12-30T12:26:30.508+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:91f5f322-6580-11f1-9b18-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363087+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62024CC0906, ecli:ECLI%3AEU%3AC%3A2026%3A370",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CC0906%20ecli%3AECLI%253AEU%253AC%253A2026%253A370",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CC0906, ecli:ECLI%3AEU%3AC%3A2026%3A370",
-      "published": "2026-12-30T12:17:38.840+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:e33f072e-447f-11f1-8095-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.363043+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CJ0227, ecli:ECLI%3AEU%3AC%3A2026%3A1105",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0227%20ecli%3AECLI%253AEU%253AC%253A2026%253A1105",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0227, ecli:ECLI%3AEU%3AC%3A2026%3A1105",
-      "published": "2026-12-30T12:17:08.920+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:731c7df4-f489-11f1-a9c0-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362999+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:C_202606707, eli:C:2026:6707:oj, celex:52026AS124327",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606707%20eli%3AC%3A2026%3A6707%3Aoj%20celex%3A52026AS124327",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:C_202606707, eli:C:2026:6707:oj, celex:52026AS124327",
-      "published": "2026-12-30T12:09:59.930+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6cb5ec2a-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362927+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:52026AS125216, oj:C_202606304, eli:C:2026:6304:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A52026AS125216%20oj%3AC_202606304%20eli%3AC%3A2026%3A6304%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:52026AS125216, oj:C_202606304, eli:C:2026:6304:oj",
-      "published": "2026-12-30T12:09:44.616+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:67b76374-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362912+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:C_202606682, eli:C:2026:6682:oj, celex:52026AS121924",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606682%20eli%3AC%3A2026%3A6682%3Aoj%20celex%3A52026AS121924",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:C_202606682, eli:C:2026:6682:oj, celex:52026AS121924",
-      "published": "2026-12-30T12:09:30.494+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6cf0d24c-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362883+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:C_202690091, eli:C:2026:6540:corrigendum:2026-12-30:oj, celex:52026XC06540R%2801%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202690091%20eli%3AC%3A2026%3A6540%3Acorrigendum%3A2026-12-30%3Aoj%20celex%3A52026XC06540R%252801%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:C_202690091, eli:C:2026:6540:corrigendum:2026-12-30:oj, celex:52026XC06540R%2801%29",
-      "published": "2026-12-30T12:09:30.157+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6c0efdc9-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362868+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:C_202606435, eli:C:2026:6435:oj, celex:C%2F2026%2F06435",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606435%20eli%3AC%3A2026%3A6435%3Aoj%20celex%3AC%252F2026%252F06435",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:C_202606435, eli:C:2026:6435:oj, celex:C%2F2026%2F06435",
-      "published": "2026-12-30T12:09:29.024+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:6cd61e5b-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362852+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025TJ0304, ecli:ECLI%3AEU%3AT%3A2026%3A375",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025TJ0304%20ecli%3AECLI%253AEU%253AT%253A2026%253A375",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025TJ0304, ecli:ECLI%3AEU%3AT%3A2026%3A375",
-      "published": "2026-12-30T12:07:22.153+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:5107af6e-64a7-11f1-9b18-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362821+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025TJ0188, ecli:ECLI%3AEU%3AT%3A2026%3A619",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025TJ0188%20ecli%3AECLI%253AEU%253AT%253A2026%253A619",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025TJ0188, ecli:ECLI%3AEU%3AT%3A2026%3A619",
-      "published": "2026-12-30T11:49:10.811+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:893dc78f-bcac-11f1-81de-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362720+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62024CJ0771, ecli:ECLI%3AEU%3AC%3A2026%3A558",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CJ0771%20ecli%3AECLI%253AEU%253AC%253A2026%253A558",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CJ0771, ecli:ECLI%3AEU%3AC%3A2026%3A558",
-      "published": "2026-12-30T11:31:17.001+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:260c749a-7b70-11f1-bf5e-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362631+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CJ0510, ecli:ECLI%3AEU%3AC%3A2026%3A745",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0510%20ecli%3AECLI%253AEU%253AC%253A2026%253A745",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0510, ecli:ECLI%3AEU%3AC%3A2026%3A745",
-      "published": "2026-12-30T11:31:07.508+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:3f72a9f4-acf5-11f1-b9e5-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362616+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CJ0308, ecli:ECLI%3AEU%3AC%3A2026%3A1127",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0308%20ecli%3AECLI%253AEU%253AC%253A2026%253A1127",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0308, ecli:ECLI%3AEU%3AC%3A2026%3A1127",
-      "published": "2026-12-30T11:29:47.338+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:39dc10fe-fa05-11f1-b38b-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362602+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CJ0342, ecli:ECLI%3AEU%3AC%3A2026%3A469",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0342%20ecli%3AECLI%253AEU%253AC%253A2026%253A469",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0342, ecli:ECLI%3AEU%3AC%3A2026%3A469",
-      "published": "2026-12-30T11:20:54.492+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:77708ae0-6571-11f1-9b18-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362572+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:32026D2856, oj:L_202602856, eli:dec_impl:2026:2856:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A32026D2856%20oj%3AL_202602856%20eli%3Adec_impl%3A2026%3A2856%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:32026D2856, oj:L_202602856, eli:dec_impl:2026:2856:oj",
-      "published": "2026-12-30T09:42:30.528+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:7c8047f0-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362557+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:32026D2852, oj:L_202602852, eli:dec_impl:2026:2852:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A32026D2852%20oj%3AL_202602852%20eli%3Adec_impl%3A2026%3A2852%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:32026D2852, oj:L_202602852, eli:dec_impl:2026:2852:oj",
-      "published": "2026-12-30T09:41:30.718+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:67a6c1a3-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362541+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:L_202691096, eli:reg_impl:2017:2470:corrigendum:2026-12-30:oj, celex:32017R2470R%2801%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202691096%20eli%3Areg_impl%3A2017%3A2470%3Acorrigendum%3A2026-12-30%3Aoj%20celex%3A32017R2470R%252801%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:L_202691096, eli:reg_impl:2017:2470:corrigendum:2026-12-30:oj, celex:32017R2470R%2801%29",
-      "published": "2026-12-30T09:41:21.288+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:59ef8e6c-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362525+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:32021R2079R%2802%29, oj:L_202691099, eli:reg_impl:2021:2079:corrigendum:2026-12-30:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A32021R2079R%252802%2529%20oj%3AL_202691099%20eli%3Areg_impl%3A2021%3A2079%3Acorrigendum%3A2026-12-30%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:32021R2079R%2802%29, oj:L_202691099, eli:reg_impl:2021:2079:corrigendum:2026-12-30:oj",
-      "published": "2026-12-30T09:41:21.213+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:785e157f-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362509+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:L_202691100, eli:reg_impl:2026:1712:corrigendum:2026-12-30:oj, celex:32026R1712R%2801%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202691100%20eli%3Areg_impl%3A2026%3A1712%3Acorrigendum%3A2026-12-30%3Aoj%20celex%3A32026R1712R%252801%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:L_202691100, eli:reg_impl:2026:1712:corrigendum:2026-12-30:oj, celex:32026R1712R%2801%29",
-      "published": "2026-12-30T09:41:21.160+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:674bd062-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362493+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:L_202691098, eli:reg_impl:2020:1163:corrigendum:2026-12-30:oj, celex:32020R1163R%2802%29",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AL_202691098%20eli%3Areg_impl%3A2020%3A1163%3Acorrigendum%3A2026-12-30%3Aoj%20celex%3A32020R1163R%252802%2529",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:L_202691098, eli:reg_impl:2020:1163:corrigendum:2026-12-30:oj, celex:32020R1163R%2802%29",
-      "published": "2026-12-30T09:41:20.971+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:67447d61-03f1-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362477+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62024CC0722, ecli:ECLI%3AEU%3AC%3A2026%3A97",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62024CC0722%20ecli%3AECLI%253AEU%253AC%253A2026%253A97",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62024CC0722, ecli:ECLI%3AEU%3AC%3A2026%3A97",
-      "published": "2026-12-30T09:26:13.556+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:d7c6a586-0803-11f1-825d-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362343+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:52026XG06302, oj:C_202606302, eli:C:2026:6302:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A52026XG06302%20oj%3AC_202606302%20eli%3AC%3A2026%3A6302%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:52026XG06302, oj:C_202606302, eli:C:2026:6302:oj",
-      "published": "2026-12-30T09:25:30.639+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:54be412b-025f-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362284+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: oj:C_202606706, eli:C:2026:6706:oj, celex:52026AS124837",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=oj%3AC_202606706%20eli%3AC%3A2026%3A6706%3Aoj%20celex%3A52026AS124837",
-      "summary": "Cellar notification: UPDATE. Identifiers: oj:C_202606706, eli:C:2026:6706:oj, celex:52026AS124837",
-      "published": "2026-12-30T09:25:30.059+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:549e842a-025f-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362268+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:C%2F2026%2F06433, oj:C_202606433, eli:C:2026:6433:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3AC%252F2026%252F06433%20oj%3AC_202606433%20eli%3AC%3A2026%3A6433%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:C%2F2026%2F06433, oj:C_202606433, eli:C:2026:6433:oj",
-      "published": "2026-12-30T09:25:29.574+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:5b5ac26e-025f-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362253+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:C%2F2026%2F06432, oj:C_202606432, eli:C:2026:6432:oj",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3AC%252F2026%252F06432%20oj%3AC_202606432%20eli%3AC%3A2026%3A6432%3Aoj",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:C%2F2026%2F06432, oj:C_202606432, eli:C:2026:6432:oj",
-      "published": "2026-12-30T09:25:29.340+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:4da00cc3-025f-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362229+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: consolidation:2014R0833%2F20261218, celex:02014R0833-20261218, eli:reg:2014:833:2026-12-18",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2014R0833%252F20261218%20celex%3A02014R0833-20261218%20eli%3Areg%3A2014%3A833%3A2026-12-18",
-      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2014R0833%2F20261218, celex:02014R0833-20261218, eli:reg:2014:833:2026-12-18",
-      "published": "2026-12-30T09:23:22.149+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:99c2f426-0428-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362182+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: consolidation:2014R0833%2F20261218_0370010",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=consolidation%3A2014R0833%252F20261218_0370010",
-      "summary": "Cellar notification: UPDATE. Identifiers: consolidation:2014R0833%2F20261218_0370010",
-      "published": "2026-12-30T09:23:19.508+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:968e5605-0428-11f2-ac06-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362165+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CC0151, ecli:ECLI%3AEU%3AC%3A2025%3A1011",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CC0151%20ecli%3AECLI%253AEU%253AC%253A2025%253A1011",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CC0151, ecli:ECLI%3AEU%3AC%3A2025%3A1011",
-      "published": "2026-12-30T09:13:34.337+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:09b1e346-dc07-11f0-8da2-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362134+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: celex:62025CJ0149, ecli:ECLI%3AEU%3AC%3A2026%3A1065",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=celex%3A62025CJ0149%20ecli%3AECLI%253AEU%253AC%253A2026%253A1065",
-      "summary": "Cellar notification: UPDATE. Identifiers: celex:62025CJ0149, ecli:ECLI%3AEU%3AC%3A2026%3A1065",
-      "published": "2026-12-30T09:01:27.741+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:918285c0-eefe-11f1-a9c0-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362075+00:00"
-    },
-    {
-      "source_id": "SRC-EURLEX-CELLAR",
-      "publisher": "Publications Office of the European Union",
-      "title": "EU legal document metadata update: ecli:ECLI%3AEU%3AC%3A2026%3A997, celex:62025CJ0312",
-      "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=ecli%3AECLI%253AEU%253AC%253A2026%253A997%20celex%3A62025CJ0312",
-      "summary": "Cellar notification: UPDATE. Identifiers: ecli:ECLI%3AEU%3AC%3A2026%3A997, celex:62025CJ0312",
-      "published": "2026-12-30T09:01:19.231+01:00",
-      "matched_terms": [
-        "EU legal document update"
-      ],
-      "cellar_id": "cellar:f771cc84-e3fc-11f1-b745-01aa75ed71a1",
-      "status": "needs_review",
-      "discovered_at": "2027-01-01T13:41:54.362061+00:00"
     }
   ],
   "source_failures": [],
   "source_next_window_start": {
-    "SRC-EURLEX-CELLAR": "2027-01-01T13:41:50.789191+00:00"
+    "SRC-EURLEX-CELLAR": "2027-01-02T12:17:01.542657+00:00"
   },
   "note": "Feed items are discovery leads. A researcher must inspect the primary source, classify legal status and amend curated records manually."
 }
